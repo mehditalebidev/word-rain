@@ -37,3 +37,7 @@ The project is set up for [Cloudflare Workers](https://developers.cloudflare.com
 ```bash
 npx wrangler deploy
 ```
+
+## License
+
+MIT, see `LICENSE`.
